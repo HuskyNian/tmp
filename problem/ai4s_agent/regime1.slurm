@@ -19,7 +19,7 @@
 #SBATCH -n 1
 #SBATCH -c 2
 #SBATCH -t 1-0
-#SBATCH --array=0-39
+#SBATCH -a 0-39%40
 #SBATCH -o problem/ai4s_agent/slurm_logs/%x_%A_%a.out
 #SBATCH -e problem/ai4s_agent/slurm_logs/%x_%A_%a.err
 
