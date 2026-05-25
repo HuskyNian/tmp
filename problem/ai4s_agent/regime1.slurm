@@ -18,7 +18,7 @@
 #SBATCH -p multicore
 #SBATCH -n 1
 #SBATCH -c 2
-#SBATCH -t 2-00:00
+#SBATCH -t 1-0
 #SBATCH --array=0-39
 #SBATCH -o problem/ai4s_agent/slurm_logs/%x_%A_%a.out
 #SBATCH -e problem/ai4s_agent/slurm_logs/%x_%A_%a.err
@@ -46,7 +46,7 @@ SCORES="${OUT_DIR}/zinc250k_scores_shard${SHARD_PADDED}_of${NUM_SHARDS}.csv"
 # Keep this low for initial screening. Increase only if runtime is acceptable.
 EXHAUSTIVENESS="${EXHAUSTIVENESS:-1}"
 BOX_MARGIN="${BOX_MARGIN:-8.0}"
-FLUSH_EVERY="${FLUSH_EVERY:-5}"
+FLUSH_EVERY= 50
 WORKERS="${WORKERS:-${SLURM_CPUS_PER_TASK:-2}}"
 
 if [[ ! -x "$PYTHON_BIN" ]]; then
