@@ -1,0 +1,2 @@
+mol_smiles,route
+Cn1[nH]c(=O)nc(-c2cc3c4cc(ccc4n2)NC(=O)N(c2cc(Cl)c(O)c(C#N)n2)C3=O)c1=O,"Cn1[nH]c(=O)nc(-c2cc3c4cc(ccc4n2)NC3=O)c1=O.O=C=Nc1cc(Cl)c(O)c(C#N)n1>>Cn1[nH]c(=O)nc(-c2cc3c4cc(ccc4n2)NC(=O)N(c2cc(Cl)c(O)c(C#N)n2)C3=O)c1=O"
