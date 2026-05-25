@@ -52,7 +52,7 @@ SCORES="${OUT_DIR}/zinc250k_scores_shard${SHARD_PADDED}_of${NUM_SHARDS}.csv"
 # Keep this low for initial screening. Increase only if runtime is acceptable.
 EXHAUSTIVENESS="${EXHAUSTIVENESS:-1}"
 BOX_MARGIN="${BOX_MARGIN:-8.0}"
-FLUSH_EVERY= 50
+FLUSH_EVERY="${FLUSH_EVERY:-50}"
 WORKERS="${WORKERS:-${SLURM_CPUS_PER_TASK:-2}}"
 
 if [[ ! -x "$PYTHON_BIN" ]]; then
