@@ -25,6 +25,12 @@
 
 set -euo pipefail
 
+export OMP_NUM_THREADS=2
+export OPENBLAS_NUM_THREADS=2
+export MKL_NUM_THREADS=2
+export NUMEXPR_NUM_THREADS=2
+export VECLIB_MAXIMUM_THREADS=2
+
 cd "${SLURM_SUBMIT_DIR:-$PWD}"
 
 LOG_DIR="problem/ai4s_agent/slurm_logs"
