@@ -7,6 +7,11 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
 from urllib.request import urlretrieve
 
+try:
+    from tqdm import tqdm
+except Exception:
+    tqdm = None
+
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 THIS_DIR = Path(__file__).resolve().parent
@@ -200,6 +205,12 @@ def append_score(scores_path, writer, record):
     writer.writerow(record)
 
 
+def progress_iter(iterable, total, desc):
+    if tqdm is None:
+        return iterable
+    return tqdm(iterable, total=total, desc=desc, dynamic_ncols=True)
+
+
 def screen(args):
     dataset_path = download_zinc250k(args.dataset)
     if args.download_only:
@@ -243,7 +254,8 @@ def screen(args):
         scored = len(done)
         if args.workers == 1:
             init_worker(config)
-            for smiles in pending:
+            iterator = progress_iter(pending, total=len(pending), desc="Scoring molecules")
+            for smiles in iterator:
                 record = score_one(smiles)
                 if record is not None:
                     append_score(args.scores, writer, record)
@@ -261,7 +273,8 @@ def screen(args):
                 initargs=(config,),
             ) as executor:
                 futures = [executor.submit(score_one, smiles) for smiles in pending]
-                for future in as_completed(futures):
+                iterator = progress_iter(as_completed(futures), total=len(futures), desc="Scoring molecules")
+                for future in iterator:
                     record = future.result()
                     if record is not None:
                         append_score(args.scores, writer, record)
