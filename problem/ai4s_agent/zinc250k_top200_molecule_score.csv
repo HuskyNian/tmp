@@ -1,0 +1,2 @@
+rank,smiles,sa_raw,vina_affinity,binding_score,validity_score,sa_score,molecule_score
+1,CC(C)(C)c1ccc2occ(CC(=O)Nc3ccccc3F)c2c1,2.084094572072681,-8.284,0.6903333333333334,1.0,0.6386351426424396,0.7161301809309106

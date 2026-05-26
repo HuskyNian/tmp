@@ -1,0 +1,137 @@
+host=node1248.csf3.man.alces.network
+job=15644321 array=15644318 task=2/40
+python=/mnt/iusers01/fatpou01/compsci01/v98251nr/miniforge3/envs/ai/bin/python
+dataset=problem/ai4s_agent/zinc250k.csv
+scores=problem/ai4s_agent/zinc250k_shard_scores/zinc250k_scores_shard02_of40.csv
+exhaustiveness=1 box_margin=8.0 workers=2 flush_every=50
+Command: /mnt/iusers01/fatpou01/compsci01/v98251nr/miniforge3/envs/ai/bin/python problem/ai4s_agent/screen_zinc250k.py --dataset problem/ai4s_agent/zinc250k.csv --scores problem/ai4s_agent/zinc250k_shard_scores/zinc250k_scores_shard02_of40.csv --num-shards 40 --shard-index 2 --workers 2 --exhaustiveness 1 --box-margin 8.0 --flush-every 50 --resume --no-write-top
+Dataset already exists: problem/ai4s_agent/zinc250k.csv
+Using shard 2/40: 6237 of 249455 molecules.
+Loaded 6237 unique valid molecules to score.
+Pending molecules: 6237
+[Vina Error] Fc1ccc2c(c1)=C1N=NC([S-])=[NH+][C@H]1[NH+]=2: RDKit failed to embed ligand: Fc1ccc2c(c1)=C1N=NC([S-])=[NH+][C@H]1[NH+]=2
+Scored 50/6237 molecules | 0.247 mol/s
+Scored 100/6237 molecules | 0.256 mol/s
+Scored 150/6237 molecules | 0.259 mol/s
+Scored 200/6237 molecules | 0.262 mol/s
+Scored 250/6237 molecules | 0.265 mol/s
+Scored 300/6237 molecules | 0.267 mol/s
+Scored 350/6237 molecules | 0.269 mol/s
+Scored 400/6237 molecules | 0.271 mol/s
+Scored 450/6237 molecules | 0.272 mol/s
+Scored 500/6237 molecules | 0.272 mol/s
+Scored 550/6237 molecules | 0.273 mol/s
+Scored 600/6237 molecules | 0.274 mol/s
+Scored 650/6237 molecules | 0.273 mol/s
+Scored 700/6237 molecules | 0.272 mol/s
+Scored 750/6237 molecules | 0.272 mol/s
+Scored 800/6237 molecules | 0.272 mol/s
+Scored 850/6237 molecules | 0.272 mol/s
+Scored 900/6237 molecules | 0.273 mol/s
+Scored 950/6237 molecules | 0.274 mol/s
+Scored 1000/6237 molecules | 0.274 mol/s
+Scored 1050/6237 molecules | 0.275 mol/s
+Scored 1100/6237 molecules | 0.275 mol/s
+Scored 1150/6237 molecules | 0.275 mol/s
+Scored 1200/6237 molecules | 0.275 mol/s
+Scored 1250/6237 molecules | 0.276 mol/s
+Scored 1300/6237 molecules | 0.276 mol/s
+Scored 1350/6237 molecules | 0.277 mol/s
+Scored 1400/6237 molecules | 0.277 mol/s
+Scored 1450/6237 molecules | 0.277 mol/s
+Scored 1500/6237 molecules | 0.277 mol/s
+Scored 1550/6237 molecules | 0.278 mol/s
+Scored 1600/6237 molecules | 0.278 mol/s
+Scored 1650/6237 molecules | 0.278 mol/s
+Scored 1700/6237 molecules | 0.279 mol/s
+Scored 1750/6237 molecules | 0.278 mol/s
+Scored 1800/6237 molecules | 0.278 mol/s
+Scored 1850/6237 molecules | 0.278 mol/s
+Scored 1900/6237 molecules | 0.278 mol/s
+Scored 1950/6237 molecules | 0.278 mol/s
+Scored 2000/6237 molecules | 0.278 mol/s
+Scored 2050/6237 molecules | 0.278 mol/s
+Scored 2100/6237 molecules | 0.278 mol/s
+Scored 2150/6237 molecules | 0.278 mol/s
+Scored 2200/6237 molecules | 0.279 mol/s
+Scored 2250/6237 molecules | 0.279 mol/s
+Scored 2300/6237 molecules | 0.279 mol/s
+Scored 2350/6237 molecules | 0.280 mol/s
+Scored 2400/6237 molecules | 0.280 mol/s
+Scored 2450/6237 molecules | 0.280 mol/s
+Scored 2500/6237 molecules | 0.281 mol/s
+Scored 2550/6237 molecules | 0.281 mol/s
+Scored 2600/6237 molecules | 0.281 mol/s
+Scored 2650/6237 molecules | 0.281 mol/s
+Scored 2700/6237 molecules | 0.282 mol/s
+Scored 2750/6237 molecules | 0.282 mol/s
+Scored 2800/6237 molecules | 0.282 mol/s
+Scored 2850/6237 molecules | 0.282 mol/s
+Scored 2900/6237 molecules | 0.282 mol/s
+Scored 2950/6237 molecules | 0.282 mol/s
+Scored 3000/6237 molecules | 0.282 mol/s
+Scored 3050/6237 molecules | 0.282 mol/s
+Scored 3100/6237 molecules | 0.283 mol/s
+Scored 3150/6237 molecules | 0.283 mol/s
+Scored 3200/6237 molecules | 0.283 mol/s
+Scored 3250/6237 molecules | 0.283 mol/s
+Scored 3300/6237 molecules | 0.283 mol/s
+Scored 3350/6237 molecules | 0.283 mol/s
+Scored 3400/6237 molecules | 0.284 mol/s
+Scored 3450/6237 molecules | 0.284 mol/s
+Scored 3500/6237 molecules | 0.284 mol/s
+Scored 3550/6237 molecules | 0.284 mol/s
+Scored 3600/6237 molecules | 0.285 mol/s
+Scored 3650/6237 molecules | 0.285 mol/s
+Scored 3700/6237 molecules | 0.285 mol/s
+Scored 3750/6237 molecules | 0.285 mol/s
+Scored 3800/6237 molecules | 0.285 mol/s
+Scored 3850/6237 molecules | 0.285 mol/s
+Scored 3900/6237 molecules | 0.285 mol/s
+Scored 3950/6237 molecules | 0.285 mol/s
+Scored 4000/6237 molecules | 0.285 mol/s
+Scored 4050/6237 molecules | 0.285 mol/s
+Scored 4100/6237 molecules | 0.286 mol/s
+Scored 4150/6237 molecules | 0.285 mol/s
+Scored 4200/6237 molecules | 0.285 mol/s
+Scored 4250/6237 molecules | 0.285 mol/s
+Scored 4300/6237 molecules | 0.286 mol/s
+Scored 4350/6237 molecules | 0.286 mol/s
+Scored 4400/6237 molecules | 0.286 mol/s
+Scored 4450/6237 molecules | 0.286 mol/s
+Scored 4500/6237 molecules | 0.285 mol/s
+Scored 4550/6237 molecules | 0.285 mol/s
+Scored 4600/6237 molecules | 0.285 mol/s
+Scored 4650/6237 molecules | 0.285 mol/s
+Scored 4700/6237 molecules | 0.285 mol/s
+Scored 4750/6237 molecules | 0.285 mol/s
+Scored 4800/6237 molecules | 0.285 mol/s
+Scored 4850/6237 molecules | 0.285 mol/s
+Scored 4900/6237 molecules | 0.285 mol/s
+Scored 4950/6237 molecules | 0.285 mol/s
+Scored 5000/6237 molecules | 0.285 mol/s
+Scored 5050/6237 molecules | 0.285 mol/s
+Scored 5100/6237 molecules | 0.284 mol/s
+Scored 5150/6237 molecules | 0.284 mol/s
+Scored 5200/6237 molecules | 0.284 mol/s
+Scored 5250/6237 molecules | 0.284 mol/s
+Scored 5300/6237 molecules | 0.284 mol/s
+Scored 5350/6237 molecules | 0.284 mol/s
+Scored 5400/6237 molecules | 0.284 mol/s
+Scored 5450/6237 molecules | 0.284 mol/s
+Scored 5500/6237 molecules | 0.284 mol/s
+Scored 5550/6237 molecules | 0.284 mol/s
+Scored 5600/6237 molecules | 0.284 mol/s
+Scored 5650/6237 molecules | 0.284 mol/s
+Scored 5700/6237 molecules | 0.284 mol/s
+Scored 5750/6237 molecules | 0.284 mol/s
+Scored 5800/6237 molecules | 0.284 mol/s
+Scored 5850/6237 molecules | 0.284 mol/s
+Scored 5900/6237 molecules | 0.283 mol/s
+Scored 5950/6237 molecules | 0.283 mol/s
+Scored 6000/6237 molecules | 0.283 mol/s
+Scored 6050/6237 molecules | 0.283 mol/s
+Scored 6100/6237 molecules | 0.283 mol/s
+Scored 6150/6237 molecules | 0.283 mol/s
+Scored 6200/6237 molecules | 0.283 mol/s
+Scored 6237/6237 molecules | 0.283 mol/s
